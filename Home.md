@@ -96,6 +96,22 @@ Welcome to the student-at-ariel wiki!
 
 זהו את שלושת המשחקים הדומים ביותר. לגבי כל אחד מהם:
 
+בחיפוש הזה ציינתי 2 משחקים שדומים בעלילה
+student life games:
+
+https://play.google.com/store/apps/details?id=com.fivebyte.lifeisagame&hl=iw
+
+https://play.google.com/store/apps/details?id=com.spearhead.virtual.high.school.life.simulator.school.game&hl=iw
+
+בחיפוש הזה סגנון הבחירה דומה
+multi choice games:
+
+https://play.google.com/store/apps/details?id=com.choiceofgames.omnibus&hl=iw
+תמונות TODO
+
+המשחק שונה בכך שהשחקן מקבל את רמת הסיפור והעלילה של משחק הבחירות יחד עם משחקיות מהנה יותר, כאשר מסתכלים על משחרי הסטודנט שמצאנו ניתן לראות שהם משחקים שאין להם יותר מידי עלילה
+כלומר מקבלים משחק עם עלילה מהנה יחד עם סיפור מושקע
+
 * שימו קישור וצילום-מסך להמחשה.
 * הסבירו מה תעשו כדי שהמשחק שלכם יהיה שונה/מקורי/מיוחד/טוב יותר מהמתחרים?  מדוע שחקנים יעדיפו דווקא את המשחק שלכם?
 
