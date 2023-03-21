@@ -17,8 +17,8 @@ Welcome to the student-at-ariel wiki!
 
 שימו כאן ציור-מסך המתאר את המשחק כפי שאתם רואים אותו בדמיון שלכם.
 
---- TODO
-
+![]()
+<img src="https://github.com/Game-Dev-Baram-Chahine/student-at-ariel/blob/main/img/exp.png" width="688" height="387">
 
 ## רכיבים רשמיים
 
