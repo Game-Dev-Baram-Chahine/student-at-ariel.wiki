@@ -37,6 +37,10 @@ Welcome to the student-at-ariel wiki!
 
  במהלך המשחק הוא יפגוש בהחלטות חשובות, שכל אחת מהן תשפיע על חייו
 
+![]()
+<img src="https://github.com/Game-Dev-Baram-Chahine/student-at-ariel/blob/main/img/exp3.png" width="688" height="387">
+
+
 ### 4. חוקים
 
 * החוקים אשר יגבילו את פעולות השחקן במשחק הם: כל פעם שניצבת אפשרות בפניו הוא יכול לבחור בין 2-4 אפשרויות (כמו fallout או פיפוש)
