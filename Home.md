@@ -96,10 +96,14 @@ student life games:
 https://play.google.com/store/apps/details?id=com.fivebyte.lifeisagame&hl=iw
 משחק זה מדבר על החיים כסימולציה, חלק מהמשחק שנפתח הוא סימולציה של חיים בזמן הלימודים
 
-
+<img src="https://github.com/Game-Dev-Baram-Chahine/student-at-ariel/blob/main/img/Screenshot%202023-03-21%20115051.png
+" width="688" height="387">
 
 https://play.google.com/store/apps/details?id=com.spearhead.virtual.high.school.life.simulator.school.game&hl=iw
 משחק זה מדבר על החיים כתלמיד, אך יש בו עלילה מובנית ללא כל בחירה
+
+<img src="https://github.com/Game-Dev-Baram-Chahine/student-at-ariel/blob/main/img/Screenshot%202023-03-21%20115130.png
+" width="688" height="387">
 
 בחיפוש הזה סגנון הבחירה דומה
 multi choice games:
@@ -107,6 +111,8 @@ multi choice games:
 https://play.google.com/store/apps/details?id=com.choiceofgames.omnibus&hl=iw
 משחק זה מדבר אך ורק על בחירות, יש בו המון מלל ולכן קשה מאוד להתחבר אליו. במשחק שלנו ננסה להמעיט במלל ונתמקד יותר בעלילה ובבחירות 
 
+![]()
+<img src="https://github.com/Game-Dev-Baram-Chahine/student-at-ariel/blob/main/img/Screenshot%202023-03-21%20115155.png" width="688" height="387">
 
 המשחק שונה בכך שהשחקן מקבל את רמת הסיפור והעלילה של משחק הבחירות יחד עם משחקיות מהנה יותר, כאשר מסתכלים על משחקי הסטודנט שמצאנו ניתן לראות שהם משחקים שאין להם יותר מידי עלילה
 כלומר מקבלים משחק עם עלילה מהנה יחד עם סיפור מושקע
