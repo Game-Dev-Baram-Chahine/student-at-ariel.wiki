@@ -66,6 +66,8 @@ Welcome to the student-at-ariel wiki!
 * בין השחקן לשחקנים אחרים (יריבים): דמויות נוספות שגם רוצות ללמוד ולהצליח, פחות יריבות בין סטודנטים אלא מול מרצים שמביאים הרבה מטלות.
 * בין השחקן לעצמו (דילמות)? כל מהות המשחק מסתתרת פה
 
+![]()
+<img src="https://github.com/Game-Dev-Baram-Chahine/student-at-ariel/blob/main/img/map.png" width="688" height="387">
 
 ### 7. גבולות
 מה יהיו הגבולות של עולם המשחק? האם העולם יהיה - 
@@ -87,6 +89,9 @@ Welcome to the student-at-ariel wiki!
 * עד כמה התוצאה תלויה במזל לעומת כישרון? 80-20 כאשר הרוב מושפע מבחירות שהשחקן עושה
 * האם המשחק יהיה "סכום אפס", שיתופי, או מורכב? מורכב- רק השחקן והבחירות שלו (ומעט מזל) יקבעו את התוצאות
 
+
+![]()
+<img src="https://med.tau.ac.il/sites/medicine.tau.ac.il/files/styles/reaserch_main_image_580_x_330/public/shutterstock_11533582_5.webp" width="688" height="387">
 ---
 
 ## סקר שוק
