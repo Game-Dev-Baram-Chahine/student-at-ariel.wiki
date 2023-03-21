@@ -96,13 +96,13 @@ student life games:
 https://play.google.com/store/apps/details?id=com.fivebyte.lifeisagame&hl=iw
 משחק זה מדבר על החיים כסימולציה, חלק מהמשחק שנפתח הוא סימולציה של חיים בזמן הלימודים
 
-<img src="https://github.com/Game-Dev-Baram-Chahine/student-at-ariel/blob/main/img/Screenshot%202023-03-21%20115051.png
+<img src="https://github.com/Game-Dev-Baram-Chahine/student-at-ariel/blob/main/img/Screenshot%202023-03-21%20115051.png?raw=true
 " width="688" height="387">
 
 https://play.google.com/store/apps/details?id=com.spearhead.virtual.high.school.life.simulator.school.game&hl=iw
 משחק זה מדבר על החיים כתלמיד, אך יש בו עלילה מובנית ללא כל בחירה
 
-<img src="https://github.com/Game-Dev-Baram-Chahine/student-at-ariel/blob/main/img/Screenshot%202023-03-21%20115130.png
+<img src="https://github.com/Game-Dev-Baram-Chahine/student-at-ariel/blob/main/img/Screenshot%202023-03-21%20115130.png?raw=true
 " width="688" height="387">
 
 בחיפוש הזה סגנון הבחירה דומה
